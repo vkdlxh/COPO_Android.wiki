@@ -6,6 +6,15 @@
 生成されたQRコードを会場の入り口などで配置し  
 参加者はQRコードを読み取り参加することができます。
 
+## Architecture
+
+### MVVM
+* ViewModel
+* LiveData
+* DataBinding
+* Firebase Auth
+* Firebase Firestore
+* Koin
 
 ## 機能
 * オフ会を開催することができる
