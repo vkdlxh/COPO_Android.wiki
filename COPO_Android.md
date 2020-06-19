@@ -25,15 +25,17 @@
 * Name
 * Email
 * PhoneNumber
+* ProfileImage
 
 ### Room
 * Title
 * Description
-* Admin
+* Userid(Admin)
 * Date
 * Location
 
 ### AttendanceInfo
-* User
+* UserId
+* RoomId
 * AttendanceTime
 * LeaveTime
